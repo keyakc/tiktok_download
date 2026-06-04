@@ -1,0 +1,78 @@
+2026-06-04T13:21:51.457Z [WARN] [TRACE] 按下了回车！输入了：
+/model
+2026-06-04T13:21:55.276Z [WARN] [TRACE] 按下了回车！输入了：
+hello
+2026-06-04T13:21:55.327Z [WARN] anthropic.beta.messages
+2026-06-04T13:21:55.376Z [WARN] queryLoop start
+2026-06-04T13:21:55.402Z [WARN] anthropic.beta.messages
+2026-06-04T13:21:55.443Z [WARN] QueryEvent trigger
+2026-06-04T13:21:55.997Z [WARN] anthropic.beta.messages
+2026-06-04T13:21:56.006Z [WARN] QueryEvent trigger
+2026-06-04T13:21:56.035Z [WARN] anthropic.beta.messages
+2026-06-04T13:21:57.110Z [WARN] anthropic.beta.messages
+2026-06-04T13:21:57.114Z [WARN] QueryEvent trigger
+2026-06-04T13:21:57.127Z [WARN] anthropic.beta.messages
+2026-06-04T13:21:59.364Z [WARN] anthropic.beta.messages
+2026-06-04T13:21:59.365Z [WARN] QueryEvent trigger
+2026-06-04T13:21:59.586Z [WARN] anthropic.beta.messages
+2026-06-04T13:22:03.051Z [WARN] QueryEvent trigger
+2026-06-04T13:22:03.691Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:00.753Z [WARN] [TRACE] 按下了回车！输入了：
+hello
+2026-06-04T13:23:00.801Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:00.814Z [WARN] queryLoop start
+2026-06-04T13:23:00.832Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:00.834Z [WARN] QueryEvent trigger
+2026-06-04T13:23:01.351Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:01.435Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:01.437Z [WARN] QueryEvent trigger
+2026-06-04T13:23:02.387Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:02.456Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:02.458Z [WARN] QueryEvent trigger
+2026-06-04T13:23:04.637Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:04.639Z [WARN] QueryEvent trigger
+2026-06-04T13:23:04.854Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:08.908Z [WARN] QueryEvent trigger
+2026-06-04T13:23:09.592Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:12.210Z [WARN] [TRACE] 按下了回车！输入了：
+/model
+2026-06-04T13:23:16.227Z [WARN] [TRACE] 按下了回车！输入了：
+hello
+2026-06-04T13:23:16.231Z [WARN] queryLoop start
+2026-06-04T13:23:16.240Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:16.266Z [WARN] QueryEvent trigger
+2026-06-04T13:23:16.799Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:16.810Z [WARN] QueryEvent trigger
+2026-06-04T13:23:17.896Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:17.901Z [WARN] QueryEvent trigger
+2026-06-04T13:23:18.178Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:20.317Z [WARN] anthropic.beta.messages
+2026-06-04T13:23:20.321Z [WARN] QueryEvent trigger
+2026-06-04T13:23:22.122Z [WARN] QueryEvent trigger
+2026-06-04T13:23:37.313Z [WARN] anthropic.beta.messages
+2026-06-04T13:24:05.349Z [WARN] [TRACE] 按下了回车！输入了：
+hello
+2026-06-04T13:24:05.360Z [WARN] queryLoop start
+2026-06-04T13:24:05.447Z [WARN] anthropic.beta.messages
+2026-06-04T13:24:05.449Z [WARN] QueryEvent trigger
+2026-06-04T13:24:06.043Z [WARN] anthropic.beta.messages
+2026-06-04T13:24:06.045Z [WARN] QueryEvent trigger
+2026-06-04T13:24:07.134Z [WARN] anthropic.beta.messages
+2026-06-04T13:24:07.135Z [WARN] QueryEvent trigger
+2026-06-04T13:24:09.406Z [WARN] anthropic.beta.messages
+2026-06-04T13:24:09.409Z [WARN] QueryEvent trigger
+2026-06-04T13:24:12.086Z [WARN] anthropic.beta.messages
+2026-06-04T13:24:13.422Z [WARN] anthropic.beta.messages
+2026-06-04T13:24:13.423Z [WARN] QueryEvent trigger
+2026-06-04T13:24:13.511Z [WARN] QueryEvent trigger
+2026-06-04T13:24:48.636Z [WARN] anthropic.beta.messages
+2026-06-04T13:25:16.266Z [WARN] [TRACE] 按下了回车！输入了：
+hello
+2026-06-04T13:25:16.328Z [WARN] anthropic.beta.messages
+2026-06-04T13:25:16.344Z [WARN] queryLoop start
+2026-06-04T13:25:16.360Z [WARN] anthropic.beta.messages
+2026-06-04T13:25:23.462Z [WARN] QueryEvent trigger
+2026-06-04T13:25:23.467Z [WARN] 响应结束，：[{"message":{"id":"v3whasLfBvuL-sAPsu-nyQc","type":"message","role":"assistant","content":[{"type":"text","text":"Hello! How can I help you with your TikTokDownloader project today?"}],"model":"gemini-pro-default","stop_reason":"end_turn","stop_sequence":null,"usage":{"input_tokens":24354,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":15,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0},"inference_geo":"","iterations":[],"speed":"standard"}},"type":"assistant","uuid":"66a5b065-459a-4cb6-abf5-f8a5dbb0980a","timestamp":"2026-06-04T13:25:23.462Z"}]
+2026-06-04T13:25:35.059Z [WARN] [TRACE] 按下了回车！输入了：
+/model
+2026-06-04T13:26:07.952Z [WARN] [TRACE] 按下了回车！输入了：
