@@ -342,17 +342,17 @@ class Parameter:
         return {}
 
     async def __get_tt_wid_params_tiktok(self) -> dict:
+        # Check if ttwid is already provided in the configured cookies to avoid "check not pass" from TikTok's anti-bot system
+        existing_ttwid = self.cookie_dict_tiktok.get(TtWidTikTok.NAME, '') or self.get_cookie_value(self.cookie_str_tiktok, TtWidTikTok.NAME)
+        if existing_ttwid:
+            self.logger.info(f"TikTok {TtWidTikTok.NAME} 本地值: {existing_ttwid}", False)
+            return {TtWidTikTok.NAME: existing_ttwid}
+            
         if tt_wid := await TtWidTikTok.get_tt_wid(
             self.logger,
             self.headers_params_tiktok,
             self.twc_tiktok
-            or f"{TtWidTikTok.NAME}={
-                self.cookie_dict_tiktok.get(TtWidTikTok.NAME, '')
-                or self.get_cookie_value(
-                    self.cookie_str_tiktok,
-                    TtWidTikTok.NAME,
-                )
-            }",
+            or f"{TtWidTikTok.NAME}={existing_ttwid}",
             proxy=self.proxy_tiktok,
         ):
             self.logger.info(
